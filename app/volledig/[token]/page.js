@@ -285,7 +285,7 @@ function Werkpunt({ w, score, opmerking, onScore, onOpmerking }) {
       <div className="vraag-tekst">{w.vraag}</div>
       <div className="opties" role="radiogroup" aria-label={w.vraag}>
         {w.opties.map((o, i) => <Optie key={i} tekst={o} gekozen={score === i} onKies={() => onScore(i)} />)}
-        <Optie tekst="Weet ik niet" gekozen={score === WEET_NIET} onKies={() => onScore(WEET_NIET)} klein />
+        {!/weet ik niet/i.test(w.opties[0]) && <Optie tekst="Weet ik niet" gekozen={score === WEET_NIET} onKies={() => onScore(WEET_NIET)} klein />}
       </div>
       {open ? (
         <textarea className="vs-tekst" rows={2} maxLength={2000} placeholder="Toelichting voor uw adviseur (optioneel)" value={opmerking} onChange={(e) => onOpmerking(e.target.value)} />
