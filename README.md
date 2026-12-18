@@ -39,3 +39,6 @@ npm run dev
 4. Redeploy.
 
 Zonder database werkt de volledige scan alleen tijdelijk (testmodus); het beheerscherm toont dan een waarschuwing.
+
+### Startpagina van de site met de volledige scan
+Zet in dat Vercel-project `STARTPAGINA=beheer`. De startpagina gaat dan naar `/beheer` in plaats van naar de kleine scan.
