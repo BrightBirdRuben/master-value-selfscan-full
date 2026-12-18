@@ -1,0 +1,364 @@
+{
+ "domains": [
+  {
+   "nr": 1,
+   "naam": "Marktpositie, merk en groeiverhaal",
+   "pijler": "Aantrekkelijk",
+   "kopersbezwaar": "Waarom zou ik dit bedrijf kopen en niet een concurrent?",
+   "vragen": [
+    {
+     "id": "1.2",
+     "vraag": "Weet u uit gesprekken met klanten waarom ze voor u kiezen?",
+     "opties": [
+      "Nee",
+      "Informeel, of alleen uit eigen gesprekken",
+      "Ja, uit minstens vijf gestructureerde gesprekken"
+     ],
+     "werkpunt": "Klanten bevragen over waarom ze kiezen",
+     "bewijsstuk": "Verslag van de klantgesprekken"
+    },
+    {
+     "id": "1.3",
+     "vraag": "Kunt u twee of drie kernassets noemen, met bewijs, die niet aan uw persoon hangen?",
+     "opties": [
+      "Nee",
+      "Ja, maar zonder bewijs of ze hangen aan mij",
+      "Ja, met bewijs en een plan"
+     ],
+     "werkpunt": "Twee of drie kernassets benoemen en versterken",
+     "bewijsstuk": "Kernassetprofiel"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "naam": "Vakkennis en onderscheidend aanbod",
+   "pijler": "Aantrekkelijk",
+   "kopersbezwaar": "Wat maakt dit bedrijf moeilijk te kopiëren, en is dat van het bedrijf?",
+   "vragen": [
+    {
+     "id": "2.1",
+     "vraag": "Weet u welke kennis het verschil maakt, bij wie ze zit en wat er gebeurt als die persoon wegvalt?",
+     "opties": [
+      "Nee",
+      "Ongeveer, maar niet op papier",
+      "Ja, in een kennisrisicokaart"
+     ],
+     "werkpunt": "Knowhow-inventaris",
+     "bewijsstuk": "Kennisrisicokaart"
+    },
+    {
+     "id": "2.3",
+     "vraag": "Zijn merk, domeinnamen, website, software en tekeningen aantoonbaar eigendom van het bedrijf?",
+     "opties": [
+      "Weet ik niet",
+      "Grotendeels, zonder bewijs",
+      "Ja, met register en overdrachten"
+     ],
+     "werkpunt": "Intellectueel eigendom op naam van het bedrijf",
+     "bewijsstuk": "IE-register met eigendomsbewijzen"
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "naam": "Klanten en omzetkwaliteit",
+   "pijler": "Aantrekkelijk",
+   "kopersbezwaar": "Wat als uw grootste klant vertrekt?",
+   "vragen": [
+    {
+     "id": "3.2",
+     "vraag": "Heeft u met uw belangrijkste klanten een schriftelijk raamcontract, en weet u wat er gebeurt bij een eigendomswijziging?",
+     "opties": [
+      "Nee",
+      "Met enkele klanten",
+      "Ja, voor de top 20, met change-of-control nagekeken"
+     ],
+     "werkpunt": "Raamcontracten met de belangrijkste klanten",
+     "bewijsstuk": "Contractenmap top 20"
+    },
+    {
+     "id": "3.3",
+     "vraag": "Welk deel van de omzet komt terug zonder dat het opnieuw verkocht moet worden, en ligt dat contractueel vast?",
+     "opties": [
+      "Weet ik niet",
+      "Een deel, zonder contract",
+      "Gemeten en grotendeels contractueel vastgelegd"
+     ],
+     "werkpunt": "Recurrente omzet contractueel vastleggen",
+     "bewijsstuk": "Overzicht recurrente omzet"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "naam": "Eigenaarsafhankelijkheid",
+   "pijler": "Overdraagbaar",
+   "kopersbezwaar": "Als u vertrekt, vertrekt de winst mee.",
+   "vragen": [
+    {
+     "id": "4.2",
+     "vraag": "Kan iemand anders beslissen, betalen en tekenen als u er niet bent?",
+     "opties": [
+      "Nee",
+      "Voor kleine zaken",
+      "Ja, binnen een vastgelegde matrix"
+     ],
+     "werkpunt": "Beslissingen en bevoegdheden",
+     "bewijsstuk": "Delegatiematrix en volmachten"
+    },
+    {
+     "id": "4.7",
+     "vraag": "Bent u de laatste twee jaar drie weken weggeweest zonder dat het bedrijf stilviel?",
+     "opties": [
+      "Nee",
+      "Eén week",
+      "Ja, met logboek"
+     ],
+     "werkpunt": "Afwezigheidstest",
+     "bewijsstuk": "Logboek en evaluatie"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "naam": "Organisatie en mensen",
+   "pijler": "Overdraagbaar",
+   "kopersbezwaar": "Wie leidt dit bedrijf na de closing?",
+   "vragen": [
+    {
+     "id": "5.2",
+     "vraag": "Weet u wie onmisbaar is, en wie hen kan vervangen?",
+     "opties": [
+      "Nee",
+      "Ongeveer",
+      "Ja, op papier, met back-up"
+     ],
+     "werkpunt": "Sleutelpersonenanalyse",
+     "bewijsstuk": "Risicolijst met back-up per persoon"
+    },
+    {
+     "id": "5.4",
+     "vraag": "Is er een maandelijks managementoverleg met cijfers en acties?",
+     "opties": [
+      "Nee",
+      "Onregelmatig",
+      "Ja, met verslagen"
+     ],
+     "werkpunt": "Managementritme",
+     "bewijsstuk": "Verslagen van minstens zes maanden"
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "naam": "Operations en leveranciers",
+   "pijler": "Overdraagbaar",
+   "kopersbezwaar": "Hoe gebeurt het werk, en hangt het af van één persoon of één leverancier?",
+   "vragen": [
+    {
+     "id": "6.1",
+     "vraag": "Kunt u op één pagina tonen hoe een order van offerte tot betaling loopt, met wie verantwoordelijk is per stap?",
+     "opties": [
+      "Nee",
+      "Ongeveer",
+      "Ja"
+     ],
+     "werkpunt": "Kernprocessen in kaart",
+     "bewijsstuk": "Procesoverzicht met eigenaar per stap"
+    },
+    {
+     "id": "6.7",
+     "vraag": "Weet u welke leveranciers kritisch zijn, en heeft u alternatieven?",
+     "opties": [
+      "Nee",
+      "Gekend, zonder alternatieven",
+      "Ja, met alternatieven"
+     ],
+     "werkpunt": "Leveranciersafhankelijkheid",
+     "bewijsstuk": "Leveranciersoverzicht met alternatieven"
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "naam": "Systemen, data en technologie",
+   "pijler": "Overdraagbaar",
+   "kopersbezwaar": "Draaien de systemen zonder u, zijn ze veilig, en wat moet ik nog investeren?",
+   "vragen": [
+    {
+     "id": "7.2",
+     "vraag": "Staan alle accounts, domeinen en beheerrechten op naam van het bedrijf, met minstens twee beheerders?",
+     "opties": [
+      "Nee",
+      "Gedeeltelijk",
+      "Ja"
+     ],
+     "werkpunt": "Accounts en beheerrechten op naam van het bedrijf",
+     "bewijsstuk": "Toegangsoverzicht"
+    },
+    {
+     "id": "7.5",
+     "vraag": "Lopen uw kernprocessen in één centraal systeem?",
+     "opties": [
+      "Nee, losse rekenbladen",
+      "Gedeeltelijk",
+      "Ja"
+     ],
+     "werkpunt": "Eén centraal systeem",
+     "bewijsstuk": "Processen die in het systeem lopen"
+    }
+   ]
+  },
+  {
+   "nr": 8,
+   "naam": "Winstkwaliteit en rapportering",
+   "pijler": "Voorspelbaar",
+   "kopersbezwaar": "Ik geloof uw EBITDA niet.",
+   "vragen": [
+    {
+     "id": "8.1",
+     "vraag": "Heeft u elke maand binnen 20 werkdagen een resultatenrekening en balans die u kunt vertrouwen?",
+     "opties": [
+      "Nee, alleen jaarcijfers",
+      "Maandcijfers, maar laat of zonder spreiding van kosten",
+      "Ja"
+     ],
+     "werkpunt": "Maandrapportering binnen 20 werkdagen",
+     "bewijsstuk": "Twaalf opeenvolgende maandrapporten"
+    },
+    {
+     "id": "8.2",
+     "vraag": "Kunt u voor elke correctie op uw EBITDA een bewijsstuk voorleggen?",
+     "opties": [
+      "Nee",
+      "Voor enkele",
+      "Ja, in een register"
+     ],
+     "werkpunt": "EBITDA-normalisatieregister",
+     "bewijsstuk": "Register met onderbouwing per correctie"
+    }
+   ]
+  },
+  {
+   "nr": 9,
+   "naam": "Balans, cash en financierbaarheid",
+   "pijler": "Voorspelbaar",
+   "kopersbezwaar": "Hoeveel cash zit er echt in, en kan ik dit financieren?",
+   "vragen": [
+    {
+     "id": "9.6",
+     "vraag": "Kunt u uw netto financiële schuld berekenen zoals een koper dat doet, inclusief schuldachtige posten?",
+     "opties": [
+      "Nee",
+      "Alleen de bankschuld",
+      "Ja"
+     ],
+     "werkpunt": "Schuldachtige posten in kaart",
+     "bewijsstuk": "Overzicht netto financiële schuld"
+    },
+    {
+     "id": "9.9",
+     "vraag": "Heeft u een kasprognose op 13 weken en 12 maanden, met een scenario voor een omzetdaling?",
+     "opties": [
+      "Nee",
+      "Een prognose zonder scenario",
+      "Ja"
+     ],
+     "werkpunt": "Kasprognose en stresstest",
+     "bewijsstuk": "Prognose tegenover realisatie, scenario"
+    }
+   ]
+  },
+  {
+   "nr": 10,
+   "naam": "Activa en investeringen",
+   "pijler": "Voorspelbaar",
+   "kopersbezwaar": "Welke investeringen erf ik, en wat is eigenlijk van het bedrijf?",
+   "vragen": [
+    {
+     "id": "10.3",
+     "vraag": "Heeft u een investeringsplan op vijf jaar, gesplitst in vervanging en groei?",
+     "opties": [
+      "Nee",
+      "Een lijst van wensen",
+      "Ja, onderbouwd"
+     ],
+     "werkpunt": "Investeringsplan op vijf jaar",
+     "bewijsstuk": "Investeringsplan met onderbouwing"
+    },
+    {
+     "id": "10.5",
+     "vraag": "Is de huurovereenkomst voor uw gebouwen marktconform, lang genoeg en overdraagbaar?",
+     "opties": [
+      "Geen schriftelijk contract",
+      "Een contract, maar kort of met onzekerheden",
+      "Ja"
+     ],
+     "werkpunt": "Huurovereenkomsten marktconform en overdraagbaar",
+     "bewijsstuk": "Huurcontracten"
+    }
+   ]
+  },
+  {
+   "nr": 11,
+   "naam": "Juridisch, fiscaal en compliance",
+   "pijler": "Controleerbaar",
+   "kopersbezwaar": "Welke verrassingen liggen er nog?",
+   "vragen": [
+    {
+     "id": "11.2",
+     "vraag": "Zijn er schriftelijke afspraken met alle aandeelhouders over een verkoop van 100% van de aandelen?",
+     "opties": [
+      "Nee",
+      "Gedeeltelijk",
+      "Ja"
+     ],
+     "werkpunt": "Afspraken tussen aandeelhouders",
+     "bewijsstuk": "Ondertekende overeenkomst"
+    },
+    {
+     "id": "11.3",
+     "vraag": "Weet u per belangrijk contract, vergunning en erkenning of het overgaat bij een verkoop?",
+     "opties": [
+      "Nee",
+      "Voor enkele",
+      "Ja, in een register"
+     ],
+     "werkpunt": "Overdraagbaarheidskaart",
+     "bewijsstuk": "Register met toestemmingen"
+    }
+   ]
+  },
+  {
+   "nr": 12,
+   "naam": "Structuur en transactiegereedheid",
+   "pijler": "Controleerbaar",
+   "kopersbezwaar": "Wat koop ik precies, en waarom zou ik het kopen?",
+   "vragen": [
+    {
+     "id": "12.7",
+     "vraag": "Kunt u in twee pagina's uitleggen waarom uw bedrijf aantrekkelijk is en voor wie, met bewijzen?",
+     "opties": [
+      "Nee",
+      "Mondeling",
+      "Ja, op papier"
+     ],
+     "werkpunt": "Equity story",
+     "bewijsstuk": "Verhaal van twee pagina's met bewijzen"
+    },
+    {
+     "id": "12.8",
+     "vraag": "Kunt u morgen een dataroom openen die de meeste vragen van een koper beantwoordt?",
+     "opties": [
+      "Nee",
+      "Gedeeltelijk",
+      "Ja, met index"
+     ],
+     "werkpunt": "Dataroom volgens een due diligence-checklist",
+     "bewijsstuk": "Dataroom met index"
+    }
+   ]
+  }
+ ]
+}

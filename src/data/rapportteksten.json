@@ -1,0 +1,1034 @@
+{
+ "1": {
+  "kernvraag": "Waarom zou ik dit bedrijf kopen en niet een concurrent, en blijft die reden bestaan als de eigenaar vertrekt?",
+  "waarom": "Een koper betaalt een marktprijs en moet daarna zelf de groei versnellen om zijn rendement te halen (Coffey). Wie hem een geloofwaardig groeipad, een sterke positie en bewezen veerkracht aanreikt, neemt een deel van dat werk en dat risico weg. Dat vertaalt zich in meer interesse, een betere multiple en minder discussie over earn-outs.",
+  "zwak": [
+   [
+    "Geen helder beeld van markt en concurrenten",
+    "Lagere multiple; de koper rekent met het gemiddelde van de sector"
+   ],
+   [
+    "Groeiplan zonder onderbouwing",
+    "De koper betaalt alleen voor het verleden, en vraagt een earn-out voor de beloofde groei"
+   ],
+   [
+    "Slechte prestaties in de laatste crisis, zonder verklaring",
+    "Prijskorting voor risico, of een koper die afhaakt"
+   ],
+   [
+    "Krimpende markt of bedreigd businessmodel",
+    "Minder kopers, een korter verkoopvenster, in het slechtste geval geen deal"
+   ],
+   [
+    "Reputatie die aan de persoon van de eigenaar hangt",
+    "Earn-out of verplichte overgangsperiode"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "1.1",
+    "titel": "Markt- en concurrentieanalyse"
+   },
+   {
+    "id": "1.4",
+    "titel": "Reputatie bewijsbaar maken"
+   },
+   {
+    "id": "1.5",
+    "titel": "Groeiplan langs vier hefbomen"
+   },
+   {
+    "id": "1.6",
+    "titel": "Overnamekandidaten in kaart"
+   },
+   {
+    "id": "1.7",
+    "titel": "Veerkrachtanalyse"
+   },
+   {
+    "id": "1.8",
+    "titel": "Toekomstbestendigheid en verkoopvenster"
+   }
+  ],
+  "werkpunten": {
+   "1.2": {
+    "waarom": "Klanten kennen de echte sterktes van een bedrijf vaak beter dan de eigenaar zelf. Priestley stelt dat de vraag \"waarom werkt u met ons?\" de kernassets blootlegt. Het antwoord toont tegelijk hoeveel van de klantrelatie aan de eigenaar hangt. Dat maakt dit werkpunt de brug tussen domein 1 en domein 4.",
+    "aanpak": [
+     "Selecteer vijf tot tien klanten. Kies een mix: grote en middelgrote klanten, recent gewonnen klanten, één of twee verloren klanten en verschillende sectoren. Alleen tevreden vaste klanten bevragen levert een te mooi beeld.",
+     "Laat het gesprek bij voorkeur voeren door iemand anders dan de eigenaar, zoals een accountmanager of een externe adviseur. Klanten zijn eerlijker tegen een derde. Presenteer het als een kwaliteits- of tevredenheidsonderzoek, wat het ook is; zo blijft de verkoopintentie vertrouwelijk.",
+     "Waarom koos u destijds voor ons?"
+    ],
+    "valkuil": "Alleen klanten bevragen die de eigenaar goed kent.",
+    "crit2": "Minstens vijf gestructureerde gesprekken, een schriftelijk verslag, en koopredenen ingedeeld naar bedrijf of persoon",
+    "crit1": "Informele indruk, minder dan vijf gesprekken, of alleen gevoerd door de eigenaar"
+   },
+   "1.3": {
+    "waarom": "Een bedrijf moet overal behoorlijk zijn, maar wordt waardevol door twee of drie dingen waarin het uitblinkt (Priestley). Die kernassets zijn de reden waarom een koper meer betaalt dan het sectorgemiddelde. Twee bedrijven met dezelfde Sellability Score kunnen zo toch een andere multiple krijgen. Dit werkpunt zet de pieken op papier.",
+    "aanpak": [
+     "Maak een longlist van sterktes uit de marktanalyse (1.1), de klantgesprekken (1.2) en een interne workshop met het managementteam.",
+     "Noemen klanten het spontaan? (Heeft het waarde?)",
+     "Kan een concurrent het binnen twee jaar kopiëren? (Is het moeilijk na te bootsen?)"
+    ],
+    "valkuil": "\"Kwaliteit en service\" als kernasset. Iedereen claimt dat; zonder meetbaar bewijs overtuigt het niemand.",
+    "crit2": "Twee of drie kernassets met bewijs, getoetst aan de vier vragen, met een versterkingsplan in uitvoering",
+    "crit1": "Kernassets benoemd, maar zonder bewijs, of ze hangen aan de eigenaar"
+   }
+  }
+ },
+ "2": {
+  "kernvraag": "Wat maakt dit bedrijf moeilijk te kopiëren, is dat van het bedrijf, en blijft het na de verkoop bestaan?",
+  "waarom": "Domein 1 toont waarom een koper het bedrijf wil. Domein 2 toont of hij het onderscheidende deel ook echt kan overnemen. Priestley noemt vastgelegde methodes, content en geregistreerd intellectueel eigendom de eerste categorie van assets: wat niet vastgelegd is, is geen asset, maar een eigenschap van een persoon.",
+  "zwak": [
+   [
+    "Kritische kennis zit bij één of twee personen",
+    "Retentievoorwaarden, earn-out of prijskorting"
+   ],
+   [
+    "Logo, website, software of tekeningen zijn eigendom van een freelancer, bureau of de eigenaar",
+    "Overdracht als voorwaarde vóór closing, of een specifieke garantie"
+   ],
+   [
+    "Bedrijfsgeheimen zijn niet beschermd",
+    "Twijfel over exclusiviteit; strengere niet-concurrentie voor verkoper en sleutelmensen"
+   ],
+   [
+    "Verouderd of versnipperd aanbod",
+    "Lagere multiple; de koper rekent een herstructurering in"
+   ],
+   [
+    "Geen nazorg of terugkerende omzet",
+    "De omzet wordt als minder zeker gewaardeerd"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "2.2",
+    "titel": "Technisch dossier per product of dienst"
+   },
+   {
+    "id": "2.4",
+    "titel": "Knowhow beschermen"
+   },
+   {
+    "id": "2.5",
+    "titel": "Portefeuillekeuze"
+   },
+   {
+    "id": "2.6",
+    "titel": "Nazorgaanbod ontwikkelen"
+   },
+   {
+    "id": "2.7",
+    "titel": "Vast innovatieritme"
+   }
+  ],
+  "werkpunten": {
+   "2.1": {
+    "waarom": "Een koper weet dat de waarde van een KMO vaak in enkele hoofden zit. Zonder overzicht gaat hij uit van het slechtste: dat de kennis bij de eigenaar en één of twee vakmensen zit. Hij reageert dan met retentievoorwaarden, een earn-out of een lagere prijs. De inventaris toont waar de kennis echt zit en welke risico's het bedrijf al aanpakt. Ze bepaalt ook welke dossiers in werkpunt 2.2 voorrang krijgen.",
+    "aanpak": [
+     "Stel per kennisdomein de vraag \"wat als die persoon morgen wegvalt?\" Doe dat in korte gesprekken met de leidinggevenden en de vakmensen zelf.",
+     "Noteer per kennisdomein: wie het beheerst, hoeveel mensen het zelfstandig kunnen, of het vastgelegd is, en hoe lang het zou duren om iemand op te leiden.",
+     "Maak een kennisrisicokaart: zet elk kennisdomein uit op twee assen, hoe kritisch het is voor de omzet en hoe geconcentreerd het is (het aantal mensen dat het kan). Kritisch en bij één persoon is de hoogste prioriteit."
+    ],
+    "valkuil": "Alleen naar de eigenaar kijken. Vaak zit kritische kennis bij een werkvoorbereider, programmeur of meesterknecht die niemand als risico ziet.",
+    "crit2": "Kennisrisicokaart voor alle kritische kennisdomeinen, met houders en acties in uitvoering",
+    "crit1": "De risico's zijn gekend, maar niet op papier, of alleen voor de eigenaar"
+   },
+   "2.3": {
+    "waarom": "Een koper koopt bij een aandelenverkoop de vennootschap, dus alleen wat de vennootschap zelf bezit. Merk, logo, website, domeinnamen, software, tekeningen en ontwerpen zijn in KMO's vaak niet van het bedrijf. Ze staan op naam van de eigenaar, of de rechten liggen bij het bureau of de freelancer die ze maakte. In due diligence leidt dat tot een overdracht als voorwaarde vóór closing, een specifieke garantie, of in het slechtste geval een onderhandeling met een derde die plots een sterke positie heeft. Bij een activaverkoop moet elk recht bovendien afzonderlijk overgedragen worden (zie 11.3).",
+    "aanpak": [
+     "Maak een register van alle intellectuele rechten en digitale bezittingen: merken, handelsnamen, logo's, domeinnamen, website, software en maatwerk, tekeningen en ontwerpen, octrooien, foto's en teksten, databanken.",
+     "Noteer per recht: wie het maakte (werknemer, freelancer, bureau, eigenaar), op wiens naam het staat, of er een schriftelijke overdracht of licentie is, en de vervaldatum van een registratie.",
+     "Controleer de registraties: merken bij het BOIP of EUIPO, domeinnamen bij de registrar, octrooien en modellen."
+    ],
+    "valkuil": "Aannemen dat betaald zijn hetzelfde is als eigenaar zijn. Een factuur van een webbureau draagt geen rechten over.",
+    "crit2": "Volledig register, alle kritische rechten aantoonbaar van de vennootschap, belangrijkste merk geregistreerd, standaardcontracten aangepast",
+    "crit1": "Grotendeels op naam van het bedrijf, maar zonder register of zonder bewijs van overdracht"
+   }
+  }
+ },
+ "3": {
+  "kernvraag": "Wat als uw grootste klant vertrekt, en blijft de omzet bestaan als u er niet meer bent?",
+  "waarom": "Klanten zijn voor bijna elke koper het belangrijkste onderdeel van de due diligence. Een strategische koper koopt vaak in de eerste plaats klanten. Een financiële koper en een bank kijken naar de voorspelbaarheid van de kasstromen waarmee de overname terugbetaald wordt. Titchen noemt afhankelijkheid van een paar klanten een van de hoofdoorzaken van falen bij lang bestaande bedrijven. Sands rekent het gebrek aan spreiding tot de risico's waarvoor investeerders de waarde verlagen.",
+  "zwak": [
+   [
+    "Eén klant met een groot deel van de omzet, zonder contract",
+    "Earn-out gekoppeld aan die klant, prijskorting of een koper die afhaakt"
+   ],
+   [
+    "Contracten die de klant toelaten op te zeggen bij een eigendomswijziging",
+    "Voorafgaande toestemming van de klant als voorwaarde, of een specifieke garantie"
+   ],
+   [
+    "Weinig terugkerende omzet",
+    "Lagere multiple; de koper waardeert de omzet als onzeker"
+   ],
+   [
+    "Verlieslatende klanten of geen prijsindexering",
+    "Neerwaartse normalisatie van de marge"
+   ],
+   [
+    "Geen orderboek of pijplijn in een systeem",
+    "De koper gelooft de forecast niet en baseert zich op het verleden"
+   ],
+   [
+    "Alle verkoop via de eigenaar",
+    "Verplichte overgangsperiode, earn-out of retentie van de eigenaar"
+   ],
+   [
+    "Algemene voorwaarden die niet tegenstelbaar zijn",
+    "Grotere aansprakelijkheid en betalingsrisico's, die de koper inprijst"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "3.1",
+    "titel": "Concentratieanalyse over drie jaar"
+   },
+   {
+    "id": "3.4",
+    "titel": "Klantwinstgevendheid en prijszetting"
+   },
+   {
+    "id": "3.5",
+    "titel": "Orderboek en pijplijn in een systeem"
+   },
+   {
+    "id": "3.6",
+    "titel": "Commerciële motor met eigen verantwoordelijken"
+   },
+   {
+    "id": "3.7",
+    "titel": "Klanttevredenheid en klachten meten"
+   },
+   {
+    "id": "3.8",
+    "titel": "Spreiding vergroten"
+   },
+   {
+    "id": "3.9",
+    "titel": "Algemene voorwaarden op punt"
+   }
+  ],
+  "werkpunten": {
+   "3.2": {
+    "waarom": "In veel KMO's steunt de relatie met de grootste klanten op jarenlange samenwerking en een handdruk met de eigenaar. Voor een koper is dat vertrouwen niet overdraagbaar. Een raamcontract maakt de relatie controleerbaar. Het is ook het document waarin een clausule over eigendomswijziging (change-of-control) staat of net niet staat. Zo'n clausule geeft de klant soms het recht om op te zeggen als de aandeelhouders wijzigen. Een koper wil dat vooraf weten.",
+    "aanpak": [
+     "Inventariseer de bestaande contracten met de twintig grootste klanten: raamcontracten, aankoopvoorwaarden van de klant, leveranciersovereenkomsten, kwaliteitsovereenkomsten. Veel grote klanten werken met hun eigen inkoopvoorwaarden; ook die gelden als contract.",
+     "Sluit raamcontracten af waar er geen zijn, te beginnen bij de grootste klanten zonder contract. Een raamcontract hoeft geen volumegarantie te bevatten om waarde te hebben: duur, prijsmechanisme en opzegtermijn zijn al veel.",
+     "Onderhandel bij een verlenging over de zwakke punten: een redelijke opzegtermijn, een prijsherzieningsclausule, en waar mogelijk geen of een beperkte change-of-control-clausule."
+    ],
+    "valkuil": "Klanten om een nieuw contract vragen op een manier die doet vermoeden dat het bedrijf verkocht wordt. Koppel het aan een gewone aanleiding: een nieuw jaar, een prijsherziening, een nieuwe productlijn.",
+    "crit2": "Contract of aanvaarde voorwaarden voor de twintig grootste klanten, nagekeken en samengevat, met vervaldata in opvolging",
+    "crit1": "Contracten voor een deel van de grote klanten, of niet nagekeken op change-of-control"
+   },
+   "3.3": {
+    "waarom": "Recurrente omzet is de omzet die terugkomt zonder dat hij elk jaar opnieuw verkocht moet worden. Een koper waardeert ze hoger, omdat ze voorspelbaar is en minder afhangt van de commerciële inspanning van de eigenaar. In een industriële KMO is er vaak meer recurrente omzet dan de eigenaar denkt: vaste klanten met herhaalbestellingen, onderhoud, onderdelen. Ze telt pas volledig mee als ze gemeten en vastgelegd is. Werkpunt 2.6 ontwikkelt het nazorgaanbod; dit werkpunt meet de terugkerende omzet en legt ze contractueel vast.",
+    "aanpak": [
+     "Deel de omzet van de laatste drie jaar in volgens de drie niveaus.",
+     "Bereken hoeveel van de omzet van vorig jaar dit jaar terugkwam bij dezelfde klanten (de omzetretentie). Een retentie boven 90% bij vaste klanten is een sterk verkoopargument.",
+     "Zet herhalende omzet om in contractuele omzet: raamcontracten met verwachte volumes, onderhoudscontracten, consignatie- of leveringsovereenkomsten, abonnementen op service (sluit aan op 2.6)."
+    ],
+    "valkuil": "Herhalende omzet presenteren als contractuele omzet. Een koper controleert de contracten.",
+    "crit2": "Gemeten over drie jaar, met omzetretentie, en een stijgend aandeel contractueel vastgelegde omzet",
+    "crit1": "Gemeten, maar grotendeels zonder contract"
+   }
+  }
+ },
+ "4": {
+  "kernvraag": "Als u morgen vertrekt, vertrekt de winst dan mee?",
+  "waarom": "Succesvolle ondernemers bouwen hun bedrijf op uit wat ze al hebben: wie ze zijn, wat ze weten en wie ze kennen (Sarasvathy). Daardoor zitten klanten, kennis en beslissingen bij de eigenaar. Dat is geen fout, maar het gevolg van succes. Een koper koopt echter voorspelbaarheid: een bedrijf dat zonder de verkoper verder kan. Dit domein zet de middelen van de ondernemer om in bezittingen van de onderneming.",
+  "zwak": [
+   [
+    "Klanten kennen alleen de eigenaar",
+    "Earn-out gekoppeld aan het behoud van die klanten"
+   ],
+   [
+    "Alle beslissingen en offertes lopen via de eigenaar",
+    "Verplichte overgangsperiode van een tot twee jaar, of een koper die afhaakt"
+   ],
+   [
+    "Kennis zit alleen in het hoofd van de eigenaar",
+    "Prijskorting of een lange consultancyverplichting"
+   ],
+   [
+    "Het bedrijf is de naam van de eigenaar",
+    "Twijfel over het behoud van de reputatie; earn-out"
+   ],
+   [
+    "Geen tweede bevoegde bij bank en overheid",
+    "Praktische problemen bij afwezigheid en bij de overdracht; de koper ziet een gebrek aan organisatie"
+   ],
+   [
+    "Geen bewijs dat het bedrijf zonder de eigenaar draait",
+    "De koper rekent met het slechtste scenario"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "4.1",
+    "titel": "Eigenaarsscan"
+   },
+   {
+    "id": "4.3",
+    "titel": "Offertes en prijszetting losmaken"
+   },
+   {
+    "id": "4.4",
+    "titel": "Persoonlijke relaties overdragen"
+   },
+   {
+    "id": "4.5",
+    "titel": "Persoonlijke vakkennis vastleggen"
+   },
+   {
+    "id": "4.6",
+    "titel": "Bekendheid omzetten in bedrijfsassets"
+   },
+   {
+    "id": "4.8",
+    "titel": "Rol na de verkoop"
+   }
+  ],
+  "werkpunten": {
+   "4.2": {
+    "waarom": "In veel KMO's is de eigenaar de enige die mag tekenen, betalen en beslissen, en de enige met toegang tot de bank en de overheidsplatformen. Bij een ziekte of een vakantie loopt het bedrijf dan vast, en bij een verkoop ziet de koper een organisatie zonder delegatie. Een beslissingsmatrix met bedragen en de bijhorende volmachten maakt zichtbaar dat het bedrijf zelfstandig functioneert.",
+    "aanpak": [
+     "Stel een beslissingsmatrix op voor de belangrijkste beslissingen: aankopen, investeringen, offertes en kortingen, aanwervingen, betalingen, contracten. Leg per beslissing vast wie beslist, tot welk bedrag, en wie geïnformeerd wordt.",
+     "Begin ruim en stel bij. Een matrix met drempels die zo laag liggen dat alles toch bij de eigenaar komt, verandert niets.",
+     "Zorg voor een tweede bevoegde bij de bank, met een duidelijke regeling voor betalingen (bijvoorbeeld een tweede handtekening boven een bepaald bedrag)."
+    ],
+    "valkuil": "Een matrix op papier die niemand gebruikt, omdat de eigenaar zich er zelf niet aan houdt.",
+    "crit2": "Matrix in gebruik, volmachten en tweede bevoegde bij de bank geregeld, toegang tot de overheidsplatformen gedeeld, noodregeling vastgelegd",
+    "crit1": "Een gedeeltelijke delegatie, of een matrix die niet gebruikt wordt"
+   },
+   "4.7": {
+    "waarom": "Alle vorige werkpunten zijn voorbereiding; dit werkpunt is het bewijs. Priestley spreekt van de \"90-day yachting test\": zou het bedrijf negentig dagen blijven werken als de eigenaar onbereikbaar op zee zit? Voor een KMO is drie tot vier weken een realistische eerste stap. Een gedocumenteerde afwezigheid zegt meer dan elk organogram, en ze toont meteen waar de overdracht nog niet gelukt is.",
+    "aanpak": [
+     "Begin met één week waarin de eigenaar onbereikbaar is, behalve voor vooraf afgesproken noodgevallen. Bouw daarna op naar drie à vier weken.",
+     "Houd een logboek bij tijdens de afwezigheid: welke beslissingen werden genomen en door wie, wat werd uitgesteld, wat liep fout, hoe vaak werd de eigenaar toch gecontacteerd en waarom.",
+     "Vergelijk de cijfers van de periode met een gewone periode: offertes, orders, leverbetrouwbaarheid, klachten, cash."
+    ],
+    "valkuil": "Op vakantie gaan en elke dag mails lezen. Dat is geen test.",
+    "crit2": "Een afwezigheid van minstens drie weken met logboek, cijfervergelijking en evaluatie, zonder ernstige verstoring",
+    "crit1": "Een test van één week, of een langere afwezigheid zonder logboek"
+   }
+  }
+ },
+ "5": {
+  "kernvraag": "Wie leidt dit bedrijf na de closing, en blijven de mensen die het verschil maken?",
+  "waarom": "Domein 4 maakt de eigenaar optioneel. Domein 5 bouwt de organisatie die zijn plaats inneemt. Coffey noemt een sterke tweede man of vrouw het \"gouden ticket\" van de eigenaar naar zijn pensioen: zonder opvolger of tweede leidinggevende ziet elke koper een groot risico. Priestley rekent het vermogen om goede mensen aan te trekken en te houden tot de assets van een bedrijf. In een krappe arbeidsmarkt is dat voor een industriële koper vaak net zo belangrijk als het machinepark.",
+  "zwak": [
+   [
+    "Geen enkele leidinggevende naast de eigenaar",
+    "Knock-out, of een lange verplichte overgangsperiode"
+   ],
+   [
+    "Sleutelpersonen zonder back-up of retentie",
+    "Retentievoorwaarden als voorwaarde voor closing, of een prijskorting"
+   ],
+   [
+    "Verloning boven of onder de markt, vooral bij familie",
+    "Normalisatie van de loonkost, discussie over de EBITDA"
+   ],
+   [
+    "Loonvoorwaarden ver boven het barema of voordelen die de koper zelf niet geeft",
+    "Een harmonisatiekost ingeprijsd door een integrerende koper, of minder geïnteresseerde strategische kopers"
+   ],
+   [
+    "Onduidelijke rol van familieleden",
+    "Twijfel over de werkelijke organisatie, risico op conflicten na de verkoop"
+   ],
+   [
+    "Hoog verloop, openstaande vacatures, vergrijsd team",
+    "Lagere multiple; de koper rekent extra werving en opleiding in"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "5.1",
+    "titel": "Organogram, functieprofielen en personeelsoverzicht"
+   },
+   {
+    "id": "5.3",
+    "titel": "Tweede leidinggevende"
+   },
+   {
+    "id": "5.5",
+    "titel": "Retentie van sleutelmedewerkers"
+   },
+   {
+    "id": "5.6",
+    "titel": "Marktconforme verloning"
+   },
+   {
+    "id": "5.7",
+    "titel": "Rol van familieleden"
+   },
+   {
+    "id": "5.8",
+    "titel": "Werfkracht"
+   },
+   {
+    "id": "5.9",
+    "titel": "Opleidings- en opvolgingsplan"
+   },
+   {
+    "id": "5.10",
+    "titel": "Loonvoorwaarden integreerbaar maken"
+   }
+  ],
+  "werkpunten": {
+   "5.2": {
+    "waarom": "Naast de eigenaar heeft elk bedrijf mensen die het verschil maken: de werkvoorbereider die elke klant kent, de programmeur van de lasrobot, de boekhouder die alle uitzonderingen weet. Een koper vraagt wie dat zijn en hoe ze aan het bedrijf gebonden zijn. Een analyse vooraf toont dat de eigenaar die risico's kent en beheerst. Ze bepaalt ook wie in aanmerking komt voor een retentieafspraak (5.5).",
+    "aanpak": [
+     "Beoordeel per sleutelpersoon het risico op vertrek: leeftijd en pensioen, tevredenheid, marktvraag naar het profiel, signalen uit gesprekken.",
+     "Bepaal per sleutelpersoon de back-up: wie kan vandaag gedeeltelijk overnemen, en wat is nodig om dat volledig te maken (opleiding, documentatie, een aanwerving)?",
+     "Koppel acties aan het hoogste risico: opleiding van een back-up (5.9), vastleggen van kennis (2.2), een retentieafspraak (5.5), en eventueel een verzekering voor sleutelpersonen (10.6)."
+    ],
+    "valkuil": "Alleen leidinggevenden als sleutelpersonen zien. Vaak zitten de grootste risico's bij vakmensen.",
+    "crit2": "Lijst met risico, back-up en acties in uitvoering, jaarlijks bijgewerkt",
+    "crit1": "Gekend, maar niet op papier of zonder back-up"
+   },
+   "5.4": {
+    "waarom": "Een maandelijks managementoverleg met cijfers en acties is het zichtbare bewijs dat het bedrijf bestuurd wordt door een team. Verslagen van minstens zes opeenvolgende maanden tonen een koper hoe beslissingen genomen worden, welke problemen er waren en hoe ze opgelost werden. Het ritme maakt ook de tweede leidinggevende (5.3) sterker, omdat beslissingen in het team vallen in plaats van in het bureau van de eigenaar.",
+    "aanpak": [
+     "Bepaal de deelnemers: de eigenaar, de tweede leidinggevende en de verantwoordelijken van de belangrijkste afdelingen, meestal vier tot zes mensen.",
+     "Geef elke leidinggevende jaardoelen, gekoppeld aan het budget (8.7) en het groeiplan (1.5), en bespreek ze elk kwartaal.",
+     "Maak van elke vergadering een kort verslag met beslissingen en acties: wie, wat, tegen wanneer."
+    ],
+    "valkuil": "Een overleg waarin vooral de eigenaar spreekt.",
+    "crit2": "Maandelijks overleg met vaste agenda, cijfers en verslag, minstens zes maanden aaneen, en jaardoelen per leidinggevende",
+    "crit1": "Onregelmatig overleg, of zonder cijfers of verslag"
+   }
+  }
+ },
+ "6": {
+  "kernvraag": "Hoe gebeurt het werk hier, en hangt het af van één persoon of één leverancier?",
+  "waarom": "Een koper wil weten wat hij koopt als hij de werkvloer op loopt: draait de productie op afspraken en cijfers, of op de ervaring van een paar mensen? Een strategische koper wil de operaties kunnen integreren of uitbreiden. Een financiële koper wil groeien zonder dat de kosten evenredig meestijgen. Een ondernemer-overnemer wil een bedrijf dat hij kan leiden zonder zelf alles te moeten weten. Coffey vat het samen in één vraag: als het bedrijf verdubbelt, kunnen de systemen en processen dat aan?",
+  "zwak": [
+   [
+    "Processen en werkinstructies niet vastgelegd",
+    "De koper prijst een integratie- of herstructureringskost in"
+   ],
+   [
+    "Geen operationele cijfers",
+    "Twijfel over efficiëntie en marge; de koper rekent met het slechtste scenario"
+   ],
+   [
+    "Ontbrekende of vervallen certificaten",
+    "Risico op verlies van klanten; een voorwaarde vóór closing"
+   ],
+   [
+    "Tekorten in veiligheid of welzijn",
+    "Specifieke garanties, reputatierisico, persoonlijke aansprakelijkheid van de nieuwe bestuurder"
+   ],
+   [
+    "Afhankelijkheid van één leverancier",
+    "Prijskorting of extra garanties"
+   ],
+   [
+    "Geen ruimte om te groeien",
+    "Het groeiplan wordt ongeloofwaardig; de koper rekent extra investeringen in"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "6.2",
+    "titel": "Werkinstructies voor kritische taken"
+   },
+   {
+    "id": "6.3",
+    "titel": "Operationele KPI's met verbeterritme"
+   },
+   {
+    "id": "6.4",
+    "titel": "Planning en capaciteit in een systeem"
+   },
+   {
+    "id": "6.5",
+    "titel": "Kwaliteitsborging en certificering"
+   },
+   {
+    "id": "6.6",
+    "titel": "Veiligheid en welzijn"
+   },
+   {
+    "id": "6.8",
+    "titel": "Leverancierscontracten en inkoopvoorwaarden"
+   },
+   {
+    "id": "6.9",
+    "titel": "Schaaltest"
+   }
+  ],
+  "werkpunten": {
+   "6.1": {
+    "waarom": "Een koper wil de werking van het bedrijf in een paar minuten begrijpen. Een procesoverzicht van offerte tot betaling maakt dat mogelijk, en toont waar het werk van een persoon afhangt, waar het vastloopt en waar geld verloren gaat. Het is ook de basis voor de andere werkpunten: welke taken een instructie nodig hebben, waar gemeten wordt, wat in een systeem hoort.",
+    "aanpak": [
+     "Teken de hoofdstroom op één pagina: offerte, order, werkvoorbereiding, aankoop, productie of uitvoering, kwaliteitscontrole, levering, facturatie en betaling. Voeg de ondersteunende processen toe die voor het bedrijf belangrijk zijn, zoals onderhoud, service of retouren.",
+     "Benoem per stap: wie verantwoordelijk is, welke input nodig is, wat de output is, welk systeem gebruikt wordt, en hoe lang de stap gemiddeld duurt.",
+     "Markeer de overdrachtsmomenten tussen afdelingen of personen. Daar ontstaan de meeste fouten en wachttijden."
+    ],
+    "valkuil": "Processen tekenen zoals ze zouden moeten lopen in plaats van zoals ze lopen. Volg een paar echte orders van begin tot einde.",
+    "crit2": "Actueel overzicht van offerte tot betaling, met verantwoordelijke, systeem en doorlooptijd per stap, en proceseigenaars",
+    "crit1": "Een overzicht dat verouderd is of niet klopt met de praktijk, of zonder verantwoordelijken"
+   },
+   "6.7": {
+    "waarom": "Een leverancier die niet vervangbaar is, heeft macht over prijs en levering. Titchen beschrijft hoe kritische leveranciers in een noodverkoop \"losgeld\" vragen om verder te leveren; in een gewone verkoop vertaalt dezelfde afhankelijkheid zich in een risico dat de koper inprijst. Een overzicht met alternatieven toont dat het bedrijf die afhankelijkheid beheerst.",
+    "aanpak": [
+     "Maak een overzicht van de inkoop per leverancier over drie jaar. Markeer de leveranciers boven 5% van de inkoop.",
+     "Bepaal welke leveranciers kritisch zijn, ook als ze klein zijn: een enige bron voor een onderdeel, een gekwalificeerde leverancier die klanten voorschrijven, een onderaannemer met een unieke vaardigheid, een softwareleverancier.",
+     "Beoordeel per kritische leverancier het risico: financiële gezondheid, alternatieven, overstaptijd, en of de relatie aan de eigenaar hangt (sluit aan op 4.4)."
+    ],
+    "valkuil": "Alleen naar grote leveranciers kijken en een kleine, onvervangbare leverancier missen.",
+    "crit2": "Overzicht met kritische leveranciers, risico en alternatieven, en voor de belangrijkste een geteste tweede bron",
+    "crit1": "Kritische leveranciers gekend, maar zonder gekwalificeerde alternatieven"
+   }
+  }
+ },
+ "7": {
+  "kernvraag": "Draaien de systemen zonder u, zijn ze veilig, en wat moet ik nog investeren?",
+  "waarom": "Een koper stelt drie vragen over technologie. Draaien de systemen zonder de eigenaar? Zijn ze veilig? En wat moet hij nog investeren? Coffey noemt technologie een vaste werkstroom in elke due diligence, met aandacht voor ERP, infrastructuur, data en beveiliging. Daarnaast is technologie in deze methodiek een rode draad: bijna elk ander domein heeft een technologische hefboom die het werk versnelt. Dat werkt alleen als dit domein op orde is.",
+  "zwak": [
+   [
+    "Accounts en beheerrechten op naam van de eigenaar of een externe IT'er",
+    "Overdracht als voorwaarde vóór closing"
+   ],
+   [
+    "Maatwerk zonder broncode of documentatie",
+    "Specifieke garantie, of de vervanging wordt van de prijs afgetrokken"
+   ],
+   [
+    "Geen geteste back-up, geen tweestapsverificatie",
+    "Bevinding in de IT due diligence, garantie, hogere premie voor een cyberverzekering"
+   ],
+   [
+    "Verouderde systemen of veel losse rekenbladen",
+    "De koper trekt de investering in een nieuw systeem af van de prijs"
+   ],
+   [
+    "Onbetrouwbare data",
+    "Hogere integratiekost, twijfel aan de cijfers"
+   ],
+   [
+    "Geen gestructureerde e-facturatie",
+    "Een compliancepunt dat de koper meteen moet oplossen"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "7.1",
+    "titel": "IT-inventaris"
+   },
+   {
+    "id": "7.3",
+    "titel": "Softwarelicenties en maatwerk"
+   },
+   {
+    "id": "7.4",
+    "titel": "Basisbeveiliging en cyberbeleid"
+   },
+   {
+    "id": "7.6",
+    "titel": "Administratie automatiseren"
+   },
+   {
+    "id": "7.7",
+    "titel": "Datakwaliteit"
+   },
+   {
+    "id": "7.8",
+    "titel": "AI en automatisering"
+   },
+   {
+    "id": "7.9",
+    "titel": "Digitale roadmap"
+   }
+  ],
+  "werkpunten": {
+   "7.2": {
+    "waarom": "Dit is een van de meest voorkomende en meest vermijdbare bevindingen in een due diligence. De hoofdbeheerder van de e-mail- en samenwerkingsomgeving is de externe IT'er. De domeinnaam staat op het privé-adres van de eigenaar. De wachtwoorden van de belangrijkste systemen zitten alleen in zijn hoofd. Dat is een risico bij uitval, een risico bij een conflict met de IT-partner, en een voorwaarde die een koper vóór closing opgelost wil zien.",
+    "aanpak": [
+     "Maak een toegangsoverzicht van alle kritische systemen: wie heeft beheerrechten, op wiens naam staat het account, en is het een persoonlijk of een functioneel account?",
+     "Zet de eigendom op naam van de vennootschap: de hoofdaccount van de e-mail- en samenwerkingsomgeving, domeinnamen (sluit aan op 2.3), websitehosting, cloudabonnementen en sociale media.",
+     "Zorg voor minstens twee beheerders per kritisch systeem, waarvan minstens één intern. Een externe IT-partner krijgt beheerrechten via een eigen account, niet als enige eigenaar."
+    ],
+    "valkuil": "Denken dat een account van het bedrijf is omdat het bedrijf de factuur betaalt.",
+    "crit2": "Alle kritische accounts en domeinen op naam van de vennootschap, minstens twee beheerders per systeem, gedeelde wachtwoordkluis, vertrekprocedure in gebruik",
+    "crit1": "Gedeeltelijk geregeld, of zonder wachtwoordkluis"
+   },
+   "7.5": {
+    "waarom": "Wanneer offertes, orders, planning, voorraad, facturatie en nacalculatie in één systeem lopen, zijn de cijfers betrouwbaar, de processen controleerbaar en de afhankelijkheid van personen kleiner. Wanneer ze verspreid zitten over rekenbladen, mailboxen en losse programma's, kost elke vraag van een koper uren zoekwerk, en klopt de ene bron niet met de andere. Een centraal systeem is ook de voorwaarde voor bijna elke automatisering en voor een dashboard (8.8).",
+    "aanpak": [
+     "Breng in kaart welke stappen van het procesoverzicht (6.1) in het centrale systeem lopen en welke erbuiten, in rekenbladen of losse tools.",
+     "Bepaal per stap buiten het systeem of ze erin kan met de bestaande software, of dat een uitbreiding, koppeling of ander systeem nodig is.",
+     "Breng eerst de stappen binnen die het meeste risico of werk geven, zoals calculatie, planning en nacalculatie."
+    ],
+    "valkuil": "Een nieuw ERP kopen in de hoop dat het de processen vanzelf ordent. Eerst de processen, dan het systeem.",
+    "crit2": "De kernprocessen van offerte tot betaling lopen in één systeem of in gekoppelde systemen, zonder dubbele invoer",
+    "crit1": "Een centraal systeem voor een deel van de processen; calculatie, planning of nacalculatie lopen erbuiten"
+   }
+  }
+ },
+ "8": {
+  "kernvraag": "Ik geloof uw EBITDA niet. Bewijs me dat ze klopt en dat ze terugkomt.",
+  "waarom": "De prijs van een KMO is in de praktijk een EBITDA maal een multiple, gecorrigeerd voor netto financiële schuld en werkkapitaal. Domein 9 behandelt die correcties. Dit domein behandelt de EBITDA zelf: is ze juist berekend, is ze herhaalbaar, en kan de koper ze controleren?",
+  "zwak": [
+   [
+    "Alleen jaarcijfers, geen maandrapportering",
+    "De koper laat zelf een winstanalyse maken; langere due diligence; afrekeningsbalansen in plaats van een locked box"
+   ],
+   [
+    "Interne cijfers sluiten niet aan bij de jaarrekening",
+    "Knock-out: de koper vertrouwt geen enkel cijfer meer"
+   ],
+   [
+    "Normalisaties zonder bewijs",
+    "Ze worden geschrapt; de EBITDA daalt"
+   ],
+   [
+    "Bezoldiging van de eigenaar onder de markt",
+    "Neerwaartse normalisatie voor de kost van een vervangende bedrijfsleider"
+   ],
+   [
+    "Huur aan de eigen vastgoedvennootschap onder de markt",
+    "Neerwaartse normalisatie naar een marktconforme huur"
+   ],
+   [
+    "Fouten in omzeterkenning of cut-off",
+    "Correctie van de winst en discussie over het werkkapitaal"
+   ],
+   [
+    "Geen budget of forecast",
+    "Earn-out op toekomstige resultaten, omdat de koper de prognose niet gelooft"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "8.3",
+    "titel": "Niet-bedrijfsmatige kosten afbouwen"
+   },
+   {
+    "id": "8.4",
+    "titel": "Transacties met de eigenaar en verbonden partijen marktconform"
+   },
+   {
+    "id": "8.5",
+    "titel": "Brutomarge per product, klant of project"
+   },
+   {
+    "id": "8.6",
+    "titel": "Omzeterkenning en cut-off"
+   },
+   {
+    "id": "8.7",
+    "titel": "Budget, forecast en afwijkingenanalyse"
+   },
+   {
+    "id": "8.8",
+    "titel": "Vroegsignaleringsdashboard"
+   },
+   {
+    "id": "8.9",
+    "titel": "Financieel factbook"
+   }
+  ],
+  "werkpunten": {
+   "8.1": {
+    "waarom": "Een jaarrekening is een momentopname die maanden na het jaareinde verschijnt. Een koper wil het verloop zien: seizoenen, trends, het effect van een prijsverhoging, het lopende jaar. Twaalf opeenvolgende maandrapporten zijn het minimum. Ze tonen ook dat het bedrijf bestuurd wordt op cijfers, niet op gevoel. Voor een bank in een overnamefinanciering zijn ze vaak een voorwaarde.",
+    "aanpak": [
+     "Spreek een vaste afsluitkalender af met de accountant: welke boekingen tegen welke werkdag, wie wat aanlevert, en wie het rapport maakt.",
+     "Bepaal de voorraadwijziging elke maand, via een permanente voorraad in het systeem of met een vaste schattingsmethode die bij het jaareinde wordt getoetst aan de inventaris.",
+     "Boek onderhanden werk, facturen te ontvangen en facturen op te maken ook maandelijks (sluit aan op 8.6)."
+    ],
+    "valkuil": "Maandcijfers op kasbasis: wat betaald is, in plaats van wat verdiend en verbruikt is.",
+    "crit2": "Volledig maandrapport binnen 20 werkdagen, met spreiding en voorraadwijziging, minstens twaalf maanden aaneen, en aansluitend bij de jaarrekening",
+    "crit1": "Maandcijfers, maar later dan 20 werkdagen, zonder spreiding van kosten of zonder voorraadwijziging"
+   },
+   "8.2": {
+    "waarom": "Elke verkoper corrigeert zijn EBITDA naar boven. Elke koper corrigeert ze naar beneden. Wie zijn correcties vooraf en eerlijk vastlegt, met bewijs, wint het grootste deel van die discussie. Twee principes maken een register geloofwaardig. Het moet symmetrisch zijn: ook correcties die de EBITDA verlagen staan erin, zoals een verloren klant of een eenmalige opbrengst. En het moet bewezen zijn: elke correctie verwijst naar een stuk dat een koper kan controleren.",
+    "aanpak": [
+     "Vertrek van de gerapporteerde EBITDA van de laatste drie boekjaren en het lopende jaar, berekend volgens één vaste definitie.",
+     "Ga elke kostenrekening en opbrengstrekening door op zoek naar posten die niet terugkomen, niet bij het bedrijf horen of niet marktconform zijn. Kijk extra naar de niet-recurrente posten, de diverse kosten, de erelonen, de voertuigen en de reiskosten.",
+     "Leg per correctie vast: bedrag per jaar, soort, verklaring, bewijsstuk en hoe zeker het is dat een koper ze aanvaardt."
+    ],
+    "valkuil": "Alleen opwaartse correcties.",
+    "crit2": "Symmetrisch register over drie jaar met bewijs per correctie, een EBITDA-brug, en correcties die samen ruim onder de helft van de EBITDA blijven",
+    "crit1": "Een lijst met correcties, maar eenzijdig of zonder bewijs"
+   }
+  }
+ },
+ "9": {
+  "kernvraag": "Hoeveel cash zit er echt in, wat erf ik aan verplichtingen, en kan ik dit financieren?",
+  "waarom": "Een koper denkt in twee stappen. Eerst bepaalt hij de ondernemingswaarde: de genormaliseerde EBITDA maal een multiple (domein 8). Daarna gaat hij van ondernemingswaarde naar aandelenprijs: hij telt de cash erbij, trekt de financiële schulden en schuldachtige posten af, en corrigeert voor het verschil tussen het werkelijke en het normale werkkapitaal. Elke euro in die tweede stap gaat één op één van de prijs af, zonder multiple, maar ook zonder dat de verkoper het altijd ziet aankomen.",
+  "zwak": [
+   [
+    "Geen normatief werkkapitaal",
+    "De koper stelt een hoge norm voor; elke euro onder die norm gaat van de prijs af"
+   ],
+   [
+    "Hoge klantendagen of incourante voorraad",
+    "Lagere cashconversie, lagere schuldcapaciteit, lagere prijs"
+   ],
+   [
+    "Achterstand bij fiscus of RSZ",
+    "Knock-out of zware garanties; signaal van financiële moeilijkheden"
+   ],
+   [
+    "Schuldachtige posten niet in kaart",
+    "De koper ontdekt ze in de due diligence en trekt ze af, vaak ruimer dan nodig"
+   ],
+   [
+    "Rekening-courant en privé-activa vermengd",
+    "Vertraging, discussie over wat mee verkocht wordt, fiscale risico's"
+   ],
+   [
+    "Persoonlijke borgen van de eigenaar zonder plan",
+    "De eigenaar blijft na de verkoop aansprakelijk, of de closing schuift op"
+   ],
+   [
+    "Geen kasprognose",
+    "De koper twijfelt aan de liquiditeit en vraagt een hogere buffer of een lagere prijs"
+   ],
+   [
+    "Niet financierbaar met bankkrediet",
+    "Minder kopers, of een grote vendor loan en een earn-out"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "9.1",
+    "titel": "Cash conversion cycle meten en sturen"
+   },
+   {
+    "id": "9.2",
+    "titel": "Normatief werkkapitaal bepalen"
+   },
+   {
+    "id": "9.3",
+    "titel": "Debiteurenbeheer verstrakken"
+   },
+   {
+    "id": "9.4",
+    "titel": "Voorraad opschonen"
+   },
+   {
+    "id": "9.5",
+    "titel": "Geen achterstand bij fiscus, RSZ of leveranciers"
+   },
+   {
+    "id": "9.7",
+    "titel": "Vervlechting met de eigenaar ontwarren"
+   },
+   {
+    "id": "9.8",
+    "titel": "Kredieten, zekerheden en borgen oplijsten"
+   },
+   {
+    "id": "9.10",
+    "titel": "Financierbaarheidstoets"
+   }
+  ],
+  "werkpunten": {
+   "9.6": {
+    "waarom": "De bankschuld is meestal snel duidelijk. De discussie gaat over alles wat erop lijkt: verplichtingen die de koper zal moeten betalen, maar die niet als financiële schuld in de balans staan. Een koper zoekt die posten actief en trekt ze af van de prijs. Een verkoper die ze zelf in kaart brengt, kan per post argumenteren of ze echt schuld zijn, of normaal werkkapitaal, of al in de EBITDA verrekend.",
+    "aanpak": [
+     "Maak een overzicht van de netto financiële schuld volgens een koperdefinitie: cash min financiële schulden min schuldachtige posten.",
+     "Ga elke balanspost en elk contract door op zoek naar verplichtingen die nog niet als schuld staan: leasingcontracten, aflossingsschema's, voorzieningen, subsidiedossiers, geschillen.",
+     "Kies per post of hij in de netto schuld of in het werkkapitaal zit, consistent met de definitie uit 9.2."
+    ],
+    "valkuil": "Alleen de bankschuld als schuld zien.",
+    "crit2": "Volledig overzicht volgens koperdefinitie, consistent met het werkkapitaal, elk kwartaal bijgewerkt",
+    "crit1": "Een overzicht van de financiële schuld, maar zonder schuldachtige posten"
+   },
+   "9.9": {
+    "waarom": "Sands beschrijft de kasprognose op 13 weken als het eerste instrument in elke turnaround: het enige overzicht dat toont of het bedrijf de komende maanden zijn verplichtingen kan nakomen. Voor een gezond bedrijf is het een teken van controle. Een prognose op 12 maanden verbindt het budget (8.7) met de kas. Een stresstest toont hoeveel buffer er is: wat gebeurt er als de omzet met 30% daalt? Een koper en zijn bank willen weten of het bedrijf een crisis overleeft zonder bijkomende financiering, zeker als ze er zelf schuld op gaan zetten.",
+    "aanpak": [
+     "Stel de prognose op 13 weken op met de directe methode, en werk ze elke week bij.",
+     "Vergelijk elke week de prognose met de realisatie van de vorige week. De betrouwbaarheid van de prognose is zelf een bewijsstuk.",
+     "Stel de prognose op 12 maanden op vanuit het budget, en werk ze elk kwartaal bij met de forecast (8.7)."
+    ],
+    "valkuil": "Een prognose die nooit met de realisatie vergeleken wordt.",
+    "crit2": "Prognose op 13 weken en 12 maanden, regelmatig bijgewerkt en vergeleken, met stresstest, break-evenpunt en liquiditeitsbuffer",
+    "crit1": "Een prognose, maar zonder vergelijking met de realisatie of zonder stresstest"
+   }
+  }
+ },
+ "10": {
+  "kernvraag": "Welke investeringen erf ik, wat is eigenlijk van het bedrijf, en hoeveel moet ik de eerste jaren bijleggen?",
+  "waarom": "Domein 8 bepaalt de EBITDA, domein 9 de stap naar de aandelenprijs. Dit domein beantwoordt een vraag die tussen beide in zit: hoeveel van de EBITDA moet het bedrijf elk jaar opnieuw investeren om ze te behouden? Voor een dienstenbedrijf is dat weinig. Voor een productiebedrijf kan het een derde of meer zijn. Een koper waardeert in feite de EBITDA min de investeringen die nodig zijn om ze te blijven verdienen.",
+  "zwak": [
+   [
+    "Geen activaregister",
+    "Langere due diligence; discussie over wat mee verkocht wordt"
+   ],
+   [
+    "Achterstallig onderhoud of verouderde machines",
+    "Aftrek van de vervangingskost van de prijs, vaak ruim ingeschat"
+   ],
+   [
+    "Investeringen structureel onder de afschrijvingen",
+    "De koper verlaagt de kasstroom en dus de schuldcapaciteit (9.10)"
+   ],
+   [
+    "Huurovereenkomst kort, niet overdraagbaar of niet marktconform",
+    "Risico op verhuis; soms een knock-out voor een koper die op die locatie rekent"
+   ],
+   [
+    "Onderverzekering",
+    "Bij schade een gedeeltelijke uitkering; de koper eist een aanpassing vóór de closing"
+   ],
+   [
+    "Hoog energieverbruik zonder plan",
+    "Hogere investeringsbehoefte en een zwakker verhaal bij klanten die duurzaamheid opvolgen"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "10.1",
+    "titel": "Activaregister met eigendomsstatus"
+   },
+   {
+    "id": "10.2",
+    "titel": "Onderhoudsplan en historiek per kritische machine"
+   },
+   {
+    "id": "10.4",
+    "titel": "Achterstallige investeringen uitvoeren of inplannen"
+   },
+   {
+    "id": "10.6",
+    "titel": "Verzekeringen afgestemd op waarden en risico's"
+   },
+   {
+    "id": "10.7",
+    "titel": "Energieverbruik en verduurzaming in kaart"
+   }
+  ],
+  "werkpunten": {
+   "10.3": {
+    "waarom": "Een koper maakt zelf een investeringsplan, en neemt daarbij het zekere voor het onzekere. Een verkoper die zijn eigen plan heeft, onderbouwd met het activaregister en de onderhoudshistoriek, geeft de koper een realistisch vertrekpunt. Het plan is ook de basis voor de vrije kasstroom in de financierbaarheidstoets (9.10). Daarnaast toont het dat de eigenaar vooruitdenkt, en dat de groei uit het groeiplan (1.5) ook in capaciteit vertaald is.",
+    "aanpak": [
+     "Vertrek van het activaregister (10.1) en de onderhoudsanalyse (10.2): welke machines bereiken de komende vijf jaar het einde van hun levensduur, of kosten steeds meer?",
+     "Lijst de vervangingsinvesteringen op per jaar, met een raming van de kost.",
+     "Lijst de groei-investeringen op, gekoppeld aan het groeiplan (1.5) en de schaaltest (6.9): welke capaciteit is nodig voor welke omzet?"
+    ],
+    "valkuil": "Een plan dat alleen groei-investeringen bevat. Een koper leest daaruit dat de vervangingen vergeten zijn.",
+    "crit2": "Plan op vijf jaar, gesplitst in vervanging en groei, onderbouwd, gefinancierd, afgestemd op budget en kasprognose, jaarlijks bijgewerkt",
+    "crit1": "Een lijst van geplande investeringen, zonder onderscheid of onderbouwing"
+   },
+   "10.5": {
+    "waarom": "Een productiebedrijf verhuizen is duur, riskant en kan maanden productie kosten. Een koper wil daarom zekerheid over de locatie. In veel KMO's huurt het bedrijf het gebouw van een vastgoedvennootschap van de eigenaar, vaak zonder schriftelijk contract, of met een contract dat jaren geleden is opgesteld. Coffey merkt op dat bijna geen enkele koper het vastgoed wil kopen, maar dat elke koper zekerheid wil om er te blijven. Een marktconforme, schriftelijke huurovereenkomst met een voldoende lange looptijd lost dat op, en laat de eigenaar toe het vastgoed te houden als inkomstenbron na de verkoop (12.3).",
+    "aanpak": [
+     "Lijst alle huurovereenkomsten op: gebouwen, terreinen, opslag, kantoren.",
+     "Stel een schriftelijke overeenkomst op waar die ontbreekt, zeker met de eigen vastgoedvennootschap.",
+     "Toets de huurprijs aan de markt, met vergelijkbare panden of een schatting door een vastgoedexpert."
+    ],
+    "valkuil": "Geen schriftelijke overeenkomst met de eigen vastgoedvennootschap, omdat \"het toch dezelfde eigenaar is\".",
+    "crit2": "Schriftelijke, geregistreerde en marktconforme overeenkomsten, met minstens vijf tot zeven jaar resterend of verlengingsopties, overdraagbaar bij een verkoop",
+    "crit1": "Een overeenkomst, maar met een korte resterende looptijd, een niet-marktconforme prijs of onzekere overdraagbaarheid"
+   }
+  }
+ },
+ "11": {
+  "kernvraag": "Welke verrassingen liggen er nog, en wie draagt ze na de closing?",
+  "waarom": "De vorige domeinen maken een bedrijf aantrekkelijk, overdraagbaar en voorspelbaar. Dit domein maakt het controleerbaar. Een koper betaalt niet alleen voor wat hij ziet, maar rekent ook af op wat hij niet kan uitsluiten. Juridische, fiscale en sociale risico's zijn daarbij bijzonder: ze zijn vaak onzichtbaar in de cijfers, ze komen pas boven in de due diligence, en ze worden in de koopovereenkomst omgezet in garanties waarvoor de verkoper nog jaren na de verkoop aansprakelijk blijft.",
+  "zwak": [
+   [
+    "Onduidelijk aandeelhouderschap of ontbrekend aandelenregister",
+    "Vertraging, of geen closing tot het rechtgezet is"
+   ],
+   [
+    "Minderheidsaandeelhouders zonder afspraken",
+    "Geen 100%-verkoop mogelijk; sommige kopers haken af"
+   ],
+   [
+    "Contracten die opgezegd kunnen worden bij een verkoop",
+    "Toestemming van de tegenpartij als voorwaarde, of een prijskorting"
+   ],
+   [
+    "Vergunning dekt de activiteit niet",
+    "Knock-out voor een strategische koper; specifieke vrijwaring"
+   ],
+   [
+    "Bodemverontreiniging of asbest",
+    "Specifieke vrijwaring, geblokkeerd bedrag of afsplitsing van het vastgoed"
+   ],
+   [
+    "Schijnzelfstandigheid, verkeerd paritair comité, onderfinanciering van pensioenen",
+    "Schuldachtige post (9.6) of specifieke vrijwaring"
+   ],
+   [
+    "Fiscale risico's",
+    "Specifieke vrijwaring tot de verjaring; soms een overname van activa in plaats van aandelen"
+   ],
+   [
+    "Geen privacybeleid",
+    "Bredere garanties; voor een groep met een eigen compliancebeleid een reden om af te haken"
+   ],
+   [
+    "Steun die teruggevorderd kan worden",
+    "Aftrek van de prijs of een specifieke vrijwaring"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "11.1",
+    "titel": "Vennootschapsdossier op orde"
+   },
+   {
+    "id": "11.4",
+    "titel": "Omgevingsvergunning en milieuvoorwaarden"
+   },
+   {
+    "id": "11.5",
+    "titel": "Bodem en asbest"
+   },
+   {
+    "id": "11.6",
+    "titel": "Sociaal-juridische risico's"
+   },
+   {
+    "id": "11.7",
+    "titel": "Pensioenverplichtingen"
+   },
+   {
+    "id": "11.8",
+    "titel": "Fiscale gezondheidscheck"
+   },
+   {
+    "id": "11.9",
+    "titel": "Privacy en gegevensbescherming"
+   },
+   {
+    "id": "11.10",
+    "titel": "Subsidies en steun met terugvorderingsrisico"
+   },
+   {
+    "id": "11.11",
+    "titel": "Register van geschillen en claims"
+   }
+  ],
+  "werkpunten": {
+   "11.2": {
+    "waarom": "De meeste kopers willen alle aandelen. Een minderheidsaandeelhouder die niet wil verkopen, of een hogere prijs vraagt, kan een transactie blokkeren of duur maken. In familiebedrijven is dat vaak het geval: kinderen die aandelen kregen via een schenking, een broer die ooit meestapte, een vroegere medewerker met een klein pakket. Soms is de eigendom gesplitst tussen blote eigendom en vruchtgebruik, of vallen de aandelen in een huwelijksgemeenschap. Wie die afspraken vooraf maakt, voorkomt dat de verkoop afhangt van één persoon.",
+    "aanpak": [
+     "Breng alle aandeelhouders in kaart, met de aard van hun rechten: volle eigendom, blote eigendom, vruchtgebruik, certificaten, huwelijksstelsel.",
+     "Lees de statuten en bestaande overeenkomsten op clausules die een verkoop beperken of vergemakkelijken.",
+     "Bespreek met alle aandeelhouders hun verwachtingen bij een verkoop: verkopen, blijven, herinvesteren? Dat gesprek is vaak moeilijker dan het juridische werk."
+    ],
+    "valkuil": "Aandelen geschonken aan kinderen zonder afspraken over een latere verkoop.",
+    "crit2": "Eén aandeelhouder, of een ondertekende overeenkomst met meeverkoopplicht en volgrecht, afgestemd op de statuten, met geregelde gesplitste eigendom",
+    "crit1": "Afspraken voor een deel van de aandeelhouders, of zonder meeverkoopplicht"
+   },
+   "11.3": {
+    "waarom": "Een bedrijf is voor een groot deel de som van zijn contracten en rechten. Bij een aandelenverkoop blijven ze in principe bij de vennootschap, maar veel contracten bevatten een clausule die de tegenpartij toelaat op te zeggen of opnieuw te onderhandelen als de controle over het bedrijf wijzigt. Bij een overname van activa moet elk contract overgedragen worden, en vaak is daarvoor de toestemming van de tegenpartij nodig. Erkenningen en vergunningen hangen soms aan voorwaarden die de koper moet kunnen blijven vervullen. Een koper wil daarom per kritisch contract en recht weten wat er gebeurt.",
+    "aanpak": [
+     "Stel een contractenregister op van alle contracten boven een drempel, met tegenpartij, looptijd, opzegtermijn en vervaldatum.",
+     "Markeer de kritische contracten en rechten: die waarvan het verlies de omzet, de levering of de activiteit raakt.",
+     "Lees per kritisch contract de clausules over wijziging van controle, overdracht, exclusiviteit, concurrentie en aansprakelijkheid."
+    ],
+    "valkuil": "Alleen de contracten lezen die de eigenaar zich herinnert.",
+    "crit2": "Volledig register met overdraagbaarheidskaart voor alle kritische contracten en rechten, grootste risico's opgelost, toestemmingen gepland",
+    "crit1": "Een register, maar zonder analyse van de overdraagbaarheid, of met open risico's bij kritische contracten"
+   }
+  }
+ },
+ "12": {
+  "kernvraag": "Wat koop ik precies, waarom zou ik het kopen, en kan ik dat allemaal controleren?",
+  "waarom": "De eerste elf domeinen bouwen de waarde op. Dit domein zorgt dat de eigenaar die waarde ook ontvangt: in de juiste structuur, met een netto opbrengst die past bij zijn doel (E.4), en met zo weinig mogelijk aansprakelijkheid na de verkoop. Het is ook het domein dat het meest afhangt van timing. Een herstructurering of een uitkeringsregime vraagt soms jaren, en een dataroom bouw je niet in een week.",
+  "zwak": [
+   [
+    "Onduidelijke groepsstructuur",
+    "Langere due diligence; de koper vreest verborgen stromen en verplichtingen"
+   ],
+   [
+    "Werkvennootschap niet stand-alone",
+    "Overgangsdiensten na de closing, of een lagere prijs voor de kost van het zelfstandig maken"
+   ],
+   [
+    "Geen doelstructuur of te late herstructurering",
+    "Een fiscaal minder gunstige verkoop, of een verkoop die moet wachten op een wachttermijn"
+   ],
+   [
+    "Geen recente waardering",
+    "Verwachtingen die niet aansluiten bij de markt; afgebroken onderhandelingen"
+   ],
+   [
+    "Geen verhaal",
+    "De koper vult het zelf in, met zijn eigen, voorzichtige aannames"
+   ],
+   [
+    "Onvolledige dataroom",
+    "Vertraging, deal fatigue, en een koper die zich afvraagt wat er ontbreekt"
+   ],
+   [
+    "Geen risicoregister",
+    "Bredere garanties en meer aansprakelijkheid na de verkoop"
+   ],
+   [
+    "Geen transactieprotocol",
+    "Uitlekken naar personeel, klanten of concurrenten; verlies van waarde tijdens het proces"
+   ]
+  ],
+  "anderWerkpunten": [
+   {
+    "id": "12.1",
+    "titel": "Groepsstructuur in kaart"
+   },
+   {
+    "id": "12.2",
+    "titel": "Stand-alone-toets"
+   },
+   {
+    "id": "12.3",
+    "titel": "Doelstructuur bepalen en tijdig herstructureren"
+   },
+   {
+    "id": "12.4",
+    "titel": "Uitkeringsbeleid vóór de verkoop"
+   },
+   {
+    "id": "12.5",
+    "titel": "Governance: raad van advies of externe bestuurder"
+   },
+   {
+    "id": "12.6",
+    "titel": "Jaarlijkse onafhankelijke waardering"
+   },
+   {
+    "id": "12.9",
+    "titel": "Risicoregister als basis voor de disclosure"
+   },
+   {
+    "id": "12.10",
+    "titel": "Transactieprotocol"
+   }
+  ],
+  "werkpunten": {
+   "12.7": {
+    "waarom": "Een koper koopt een toekomst, maar betaalt op basis van aannames: de marge blijft, de klanten blijven, de groei komt, de investeringen zijn beperkt, het team blijft. Singleton wijst erop dat de due diligence vooral die aannames onderzoekt. Een equity story maakt de aannames expliciet en bewijst ze, met de bewijsstukken uit de andere domeinen. Ze benoemt ook de zwaktes eerlijk, want een koper vindt ze toch, en presenteert ze waar mogelijk als een kans voor de koper. Het verhaal is twee pagina's lang, en vormt de kern van de teaser, het informatiememorandum en de managementpresentatie.",
+    "aanpak": [
+     "Bepaal de vijf aannames waarop een koper zijn prijs zal baseren.",
+     "Koppel aan elke aanname een bewijs uit de dataroom: een cijfer, een contract, een register.",
+     "Schrijf het verhaal in twee pagina's, in de taal van de koper, zonder superlatieven."
+    ],
+    "valkuil": "Een verhaal vol bijvoeglijke naamwoorden en zonder cijfers.",
+    "crit2": "Verhaal van twee pagina's met de aannames achter de prijs bewezen, zwaktes benoemd en waar mogelijk als kans gepresenteerd, getoetst per kopertype",
+    "crit1": "Een verhaal, maar zonder bewezen aannames of zonder eerlijke zwaktes"
+   },
+   "12.8": {
+    "waarom": "De dataroom is de plaats waar de koper zijn aannames toetst. Een volledige, logisch geordende dataroom versnelt de due diligence, beperkt het aantal vragen en verhoogt het vertrouwen. Een onvolledige dataroom vertraagt het proces, leidt tot honderden vragen, en laat de koper vermoeden dat er iets verborgen wordt. Wie de dataroom opbouwt tijdens het programma, heeft hem klaar wanneer het moment komt. De registers uit dit werkboek kunnen bovendien rechtstreeks dienen als bijlagen bij de koopovereenkomst: de lijst van contracten, personeel, activa, vergunningen, geschillen.",
+    "aanpak": [
+     "Gebruik een due diligence-checklist als vertrekpunt en neem de indeling over.",
+     "Vul de mappen met de bewijsstukken die tijdens het programma ontstaan.",
+     "Meet de volledigheid: welk deel van de checklist is met documenten beantwoord? Dat is de meetindicator van dit domein."
+    ],
+    "valkuil": "Alles in één keer delen met elke kandidaat, ook gevoelige informatie.",
+    "crit2": "Dataroom met index, minstens 80% van de checklist beantwoord, toegang per fase bepaald, persoonsgegevens geanonimiseerd",
+    "crit1": "Een dataroom in opbouw, minder dan 80% van de checklist beantwoord, of zonder fasering"
+   }
+  }
+ }
+}
